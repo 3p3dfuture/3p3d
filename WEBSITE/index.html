@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3p3d | Project Prototype Product</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');
+        body { font-family: 'Cairo', sans-serif; }
+        
+        :root {
+            --brand-dark: #122438;     
+            --brand-blue: #32536c;     
+            --brand-light: #5b7c94;    
+            --bg-dark: #0b1118;        
+        }
+    </style>
+</head>
+<body class="bg-[#0b1118] text-gray-200 min-h-screen selection:bg-[#32536c] selection:text-white flex flex-col">
+
+    <header class="border-b border-[#32536c]/30 bg-[#122438]/40 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3 text-center sm:text-right">
+                <img src="charecterlogo.jpg" alt="3p3d Character Logo" class="w-12 h-12 object-cover object-top rounded-full border border-[#32536c]/50 bg-[#122438]">
+                <div>
+                    <h1 class="text-2xl font-black tracking-wider text-white">3p3d</h1>
+                    <p class="text-[10px] text-gray-400">Project Prototype Product</p>
+                </div>
+            </div>
+            
+            <nav class="flex bg-[#0b1118]/60 p-1 rounded-xl border border-[#32536c]/30">
+                <button id="btn-home" onclick="switchPage('home')" class="px-6 py-2 rounded-lg text-sm font-bold transition-all duration-200 text-white bg-[#32536c] border border-[#5b7c94]/30 shadow-md cursor-pointer">
+                    الرئيسية
+                </button>
+                <button id="btn-products" onclick="switchPage('products')" class="px-6 py-2 rounded-lg text-sm font-bold transition-all duration-200 text-gray-400 hover:text-white cursor-pointer">
+                    المنتجات والمعرض
+                </button>
+            </nav>
+
+            <div class="hidden md:block text-xs font-bold text-gray-300 bg-[#122438] px-4 py-2 rounded-full border border-[#32536c]/50 shadow-inner">
+                نحن لسنا متشابهين ✨
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-[#0b1118] overflow-hidden border-b border-[#32536c]/20 min-h-[380px] flex items-center justify-center">
+        <div class="absolute inset-0 z-0">
+            <img src="hero-banner.jpg" alt="3p3d Banner" class="w-full h-full object-cover opacity-45 object-center">
+            <div class="absolute inset-0 bg-gradient-to-b from-[#0b1118]/80 via-[#0b1118]/40 to-[#0b1118]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto text-center py-16 px-6">
+            <h2 class="text-4xl sm:text-5xl font-black text-white mb-5 tracking-tight leading-tight drop-shadow-[0_4px_12px_rgba(0,0,0,0.9)]">
+                ابداع بلا حدود مع <span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-200 via-[#5b7c94] to-[#32536c]">3p3d</span>
+            </h2>
+            <p class="text-gray-200 max-w-2xl mx-auto text-sm sm:text-base font-normal leading-relaxed drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] bg-[#0b1118]/60 p-4 rounded-2xl backdrop-blur-sm border border-[#32536c]/20">
+                مفهوم جديد لتجسيد الأفكار وتحويل الخيال إلى مجسمات ملموسة وقطع فنية وحلول ذكية بأحدث تقنيات التصنيع الرقمي.
+            </p>
+        </div>
+    </section>
+
+    <div class="flex-grow">
+        
+        <main id="page-home" class="max-w-6xl mx-auto px-6 py-16 space-y-20">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-4">
+                    <div class="inline-block bg-[#32536c]/30 border border-[#5b7c94]/40 text-[#5b7c94] text-xs font-bold px-3 py-1 rounded-full">قصتنا ورؤيتنا</div>
+                    <h3 class="text-3xl font-black text-white">من نحن؟</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        نحن في براند <span class="text-white font-bold">3p3d</span> (Project Prototype Product) لسنا مجرد متجر لبيع المجسمات الاعتيادية؛ بل نحن مصنع إبداعي مصغر يسعى لكسر المألوف وتقديم منتجات فريدة تعكس شخصيتك واهتماماتك. انطلقنا بشعار <span class="text-[#5b7c94] font-bold">"نحن لسنا متشابهين"</span> لنمنح كل عميل قطعة مميزة تعبر عنه شخصياً بجودة استثنائية واهتمام بالغ بأدق التفاصيل الهندسية والفنية.
+                    </p>
+                </div>
+                <div class="bg-[#122438]/30 border border-[#32536c]/30 p-8 rounded-2xl flex items-center justify-center relative overflow-hidden group">
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#32536c]/10 rounded-full blur-2xl"></div>
+                    <span class="text-7xl font-black text-[#32536c]/50 tracking-widest select-none group-hover:scale-110 transition-transform duration-300">3P3D</span>
+                </div>
+            </div>
+
+            <div class="bg-[#122438]/20 border border-[#32536c]/20 rounded-3xl p-8 md:p-12 relative overflow-hidden">
+                <div class="max-w-3xl space-y-4">
+                    <h3 class="text-2xl font-black text-white flex items-center gap-2">
+                        <span class="text-[#5b7c94]">■</span> ما هي الطباعة ثلاثية الأبعاد؟
+                    </h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        هي تقنية تصنيع ثورية مستدامة تقوم على بناء الأجسام والمجسمات طبقة تلو الأخرى (Layer by Layer) مباشرة من ملف رقمي ثلاثي الأبعاد مصمم على الكمبيوتر. على عكس الطرق التقليدية التي تقطع وتنحت من المواد وتتسبب بهدرها، تتيح لنا هذه التقنية إنتاج أشكال هندسية معقدة للغاية، خفيفة الوزن، وعالية الصلابة، مع إمكانية التخصيص اللامحدود لكل منتج على حدة ليناسب تطلعاتك تماماً.
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <div class="text-center">
+                    <h3 class="text-2xl font-black text-white">اتجاهاتنا وأهدافنا المستقبليّة</h3>
+                    <p class="text-gray-400 text-xs mt-2">الركائز التي نبني عليها كل قطعة ننتجها</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-[#122438]/40 border border-[#32536c]/20 p-6 rounded-2xl space-y-3">
+                        <div class="text-2xl">🎯</div>
+                        <h4 class="text-base font-bold text-white">التخصيص المطلق</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed">نطمح لتمكين كل شخص من تصميم واقتناء ملحقاته ومجسماته بناءً على مقاساته، ألوانه المفضلة، وهويته الخاصة.</p>
+                    </div>
+                    <div class="bg-[#122438]/40 border border-[#32536c]/20 p-6 rounded-2xl space-y-3">
+                        <div class="text-2xl">🚀</div>
+                        <h4 class="text-base font-bold text-white">دعم الجيمنج والإنتاجية</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed">التركيز على ابتكار ملحقات وحوامل ذكية لـ الـ PC والـ Playstation تجمع بين جمال المظهر وحل مشكلات التنظيم وترتيب الكوابل.</p>
+                    </div>
+                    <div class="bg-[#122438]/40 border border-[#32536c]/20 p-6 rounded-2xl space-y-3">
+                        <div class="text-2xl">💎</div>
+                        <h4 class="text-base font-bold text-white">الاستدامة والجودة</h4>
+                        <p class="text-gray-400 text-xs leading-relaxed">استخدام مواد صديقة للبيئة (مثل خامات PLA النباتية المستدامة) مع تطبيق معايير هندسية صارمة لضمان متانة وصلابة المنتجات.</p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <main id="page-products" class="max-w-7xl mx-auto px-6 py-12 hidden space-y-8">
+            
+            <div class="flex flex-wrap justify-center gap-2 md:gap-3 bg-[#122438]/30 p-2 rounded-2xl border border-[#32536c]/20 max-w-4xl mx-auto">
+                <button onclick="filterCategory('all')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-[#32536c] text-white cursor-pointer transition-all">الكل</button>
+                <button onclick="filterCategory('gifts')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold text-gray-400 hover:text-white cursor-pointer transition-all">🎁 هدايا</button>
+                <button onclick="filterCategory('accessories')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold text-gray-400 hover:text-white cursor-pointer transition-all">✨ اكسسوارات</button>
+                <button onclick="filterCategory('gaming')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold text-gray-400 hover:text-white cursor-pointer transition-all">🎮 ملحقات PC & PS</button>
+                <button onclick="filterCategory('figures')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold text-gray-400 hover:text-white cursor-pointer transition-all">🗿 مجسمات</button>
+                <button onclick="filterCategory('custom')" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold text-gray-400 hover:text-white cursor-pointer transition-all">🛠️ طلبات خاصة</button>
+            </div>
+
+            <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 pt-6">
+                </div>
+        </main>
+
+    </div>
+
+    <footer class="border-t border-[#32536c]/20 bg-[#0b1118] py-6 text-center text-xs text-gray-500">
+        &copy; 2026 براند 3p3d. جميع الحقوق محفوظة - نحن لسنا متشابهين.
+    </footer>
+
+    <script>
+        // نظام التبديل الفوري بين الصفحتين الرئيسية والمنتجات
+        function switchPage(page) {
+            const homePage = document.getElementById('page-home');
+            const productsPage = document.getElementById('page-products');
+            const btnHome = document.getElementById('btn-home');
+            const btnProducts = document.getElementById('btn-products');
+
+            if (page === 'home') {
+                homePage.classList.remove('hidden');
+                productsPage.classList.add('hidden');
+                btnHome.className = "px-6 py-2 rounded-lg text-sm font-bold transition-all duration-200 text-white bg-[#32536c] border border-[#5b7c94]/30 shadow-md cursor-pointer";
+                btnProducts.className = "px-6 py-2 rounded-lg text-sm font-bold transition-all duration-200 text-gray-400 hover:text-white cursor-pointer";
+            } else {
+                homePage.classList.add('hidden');
+                productsPage.classList.remove('hidden');
+                btnProducts.className = "px-6 py-2 rounded-lg text-sm font-bold transition-all duration-200 text-white bg-[#32536c] border border-[#5b7c94]/30 shadow-md cursor-pointer";
+                btnHome.className = "px-6 py-2 rounded-lg text-sm font-bold transition-all duration-200 text-gray-400 hover:text-white cursor-pointer";
+                // عرض المنتجات فور فتح الصفحة
+                displayProducts('all');
+            }
+        }
+
+        // ==========================================
+        // مصفوفة المنتجات مهيأة حسب الأقسام الجديدة
+        // ==========================================
+        const products = [
+            {
+                id: 1,
+                category: "gaming",
+                name: "قاعدة يد التحكم البلورية",
+                desc: "قاعدة بلورية مصممة خصيصاً لمحبين اقتناء القطع النادرة والمميزة، مطبوعة بدقة فائقة.",
+                dimensions: "عرض 14 × عمق 12 × ارتفاع 22 سم",
+                price: "150 ريال",
+                image: "https://images.unsplash.com/photo-1615811361523-6bd03d7748e7?w=600&q=80"
+            },
+            {
+                id: 2,
+                category: "accessories",
+                name: "مزهرية هندسية متموجة",
+                desc: "تحفة فنية فريدة تعتمد على الخداع البصري من خلال تموجات الأسطح، مصممة خصيصاً لتناسب الديكورات المودرن المينيمال.",
+                dimensions: "قطر 10 × ارتفاع 25 سم",
+                price: "85 ريال",
+                image: "" 
+            },
+            {
+                id: 3,
+                category: "gifts",
+                name: "لوحة مكتبية مخصصة بالاسم",
+                desc: "هدية فاخرة للمكاتب والشركات، يتم طباعة الاسم والمنصب بخط عربي أصيل وتداخل ألوان كحلي وذهبي مميز.",
+                dimensions: "عرض 25 × ارتفاع 7 سم",
+                price: "110 ريال",
+                image: "" 
+            },
+            {
+                id: 4,
+                category: "figures",
+                name: "مجسم ميكا هندسي منخفض الأضلاع",
+                desc: "مجسم فني مستقبلي رائع بتفاصيل حادة يعكس مظهر الروبوتات المتقدمة، مثالي لعشاق الديكورات التقنية السايبـربانك.",
+                dimensions: "ارتفاع 20 سم",
+                price: "130 ريال",
+                image: "" 
+            },
+            {
+                id: 5,
+                category: "custom",
+                name: "طباعة النماذج الأولية والمشاريع الخاصة",
+                desc: "هل لديك فكرة أو ملف جاهز؟ نتيح لك رفعه وتخصيص نوع المادة والصلابة لطباعة مشروعك الخاص أو القطع البديلة بدقة متناهية.",
+                dimensions: "حسب ملف التصميم (STL/STEP)",
+                price: "يحدد بعد معاينة الملف",
+                image: "" 
+            }
+        ];
+
+        const whatsappNumber = "966558510310";
+
+        // دالة إنشاء كروت المنتجات مع دعم الفلترة حسب القسم
+        function displayProducts(filter) {
+            const grid = document.getElementById('products-grid');
+            grid.innerHTML = ''; 
+
+            products.forEach(item => {
+                if (filter !== 'all' && item.category !== filter) return;
+
+                const textMessage = `مرحباً براند 3p3d 👋\nأود الاستفسار عن طلب المنتج التالي:\n- القسم: ${item.category}\n- الاسم: ${item.name}\n- الأبعاد: ${item.dimensions}\n- السعر: ${item.price}`;
+                const encodedText = encodeURIComponent(textMessage);
+                const finalWhatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedText}`;
+
+                let imageAreaHtml = '';
+                if(item.image && item.image.trim() !== "") {
+                    imageAreaHtml = `<img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">`;
+                } else {
+                    imageAreaHtml = `
+                        <div class="w-full h-full bg-[#122438]/80 flex flex-col justify-center items-center gap-2 border-b border-[#32536c]/40">
+                            <span class="text-4xl text-[#5b7c94] font-black tracking-widest animate-pulse">3D</span>
+                            <span class="text-xs text-gray-400 font-medium">جاري تجهيز صورة المنتج 📦</span>
+                        </div>
+                    `;
+                }
+
+                const cardHtml = `
+                    <div class="bg-[#122438]/40 border border-[#32536c]/30 rounded-2xl overflow-hidden shadow-2xl hover:border-[#5b7c94]/60 transition-all duration-300 group flex flex-col">
+                        <div class="h-60 relative overflow-hidden bg-[#0b1118]">
+                            ${imageAreaHtml}
+                            <div class="absolute top-4 left-4 bg-[#122438]/90 backdrop-blur text-white text-xs px-3 py-1.5 rounded-lg font-bold border border-[#32536c]/40 shadow-md">
+                                ${item.price}
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 flex flex-col flex-grow text-right">
+                            <h3 class="text-lg font-bold text-white mb-2 group-hover:text-[#5b7c94] transition-colors duration-200">${item.name}</h3>
+                            <p class="text-gray-400 text-xs leading-relaxed mb-6 flex-grow">${item.desc}</p>
+                            
+                            <div class="bg-[#0b1118]/60 border border-[#32536c]/20 rounded-xl p-3 mb-5 flex justify-between items-center">
+                                <span class="text-[11px] text-gray-500">الأبعاد:</span>
+                                <span class="text-[11px] text-[#5b7c94] font-medium tracking-wide">${item.dimensions}</span>
+                            </div>
+                            
+                            <a href="${finalWhatsappUrl}" target="_blank" class="w-full text-center bg-[#32536c] hover:bg-[#122438] text-white border border-[#5b7c94]/40 font-bold py-3 px-4 rounded-xl shadow-lg transition-all duration-200 transform active:scale-[0.98] flex justify-center items-center gap-2">
+                                <svg class="w-4 h-4 fill-current text-emerald-400" viewBox="0 0 24 24">
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397 0 11.966 0c3.178.001 6.169 1.24 8.413 3.488 2.245 2.248 3.481 5.239 3.481 8.414-.004 6.557-5.342 11.905-11.91 11.905-1.995-.001-3.956-.5-5.707-1.45L0 24zm6.59-4.846c1.643.975 3.251 1.489 4.794 1.49 5.375 0 9.75-4.373 9.753-9.752.001-2.605-1.011-5.054-2.852-6.895C16.442 2.156 13.991 1.154 11.966 1.154c-5.378 0-9.754 4.374-9.756 9.754-.001 1.636.52 3.216 1.509 4.883l-.995 3.634 3.733-.977zm11.233-6.1c-.266-.134-1.576-.778-1.82-.866-.243-.088-.422-.132-.599.134-.176.265-.682.866-.836 1.043-.154.177-.308.199-.574.065-.266-.134-1.125-.415-2.143-1.323-.79-.705-1.324-1.577-1.48-1.842-.155-.266-.017-.41.117-.543.12-.12.266-.31.4-.464.133-.155.177-.265.266-.443.089-.177.044-.332-.022-.464-.067-.133-.599-1.442-.821-1.974-.217-.521-.453-.45-.623-.458-.161-.007-.346-.008-.53-.008-.184 0-.485.069-.74.346-.254.278-.973.951-.973 2.32 0 1.369.996 2.693 1.137 2.883.141.19 1.96 2.993 4.747 4.194.663.286 1.18.457 1.583.585.667.212 1.274.182 1.754.11.535-.08 1.576-.644 1.798-1.235.222-.592.222-1.102.155-1.208-.066-.107-.244-.172-.51-.306z"/>
+                                    اطلب الآن عبر واتساب
+                                </a>
+                        </div>
+                    </div>
+                `;
+                grid.innerHTML += cardHtml;
+            });
+        }
+
+        // دالة تغيير نمط ومظهر أزرار الفلترة النشطة
+        function filterCategory(category) {
+            displayProducts(category);
+            
+            const buttons = document.querySelectorAll('.cat-btn');
+            buttons.forEach(btn => {
+                btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold text-gray-400 hover:text-white cursor-pointer transition-all";
+            });
+            
+            // تمييز الزر النشط حالياً
+            event.target.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-[#32536c] text-white cursor-pointer transition-all";
+        }
+    </script>
+</body>
+</html>
